@@ -17,6 +17,9 @@ class Settings(BaseSettings):
 
     model_config = SettingsConfigDict(env_file=".env", extra="ignore", case_sensitive=False)
 
+    # Reported by GET /api/health
+    app_version: str = "dev"
+
     # Logging
     log_level: str = "INFO"
 
